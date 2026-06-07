@@ -1,0 +1,174 @@
+/* 🌍 Base */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+    color: white;
+    overflow-x: hidden;
+    transition: background 0.5s, color 0.5s;
+}
+
+/* ✨ Navbar */
+nav {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    backdrop-filter: blur(12px);
+    background: rgba(255,255,255,0.08);
+    box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav li {
+    margin-left: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ffd700;
+}
+
+/* 🎯 Hero Section */
+.hero {
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+}
+
+.hero span {
+    color: #ffd700;
+}
+
+/* 🧾 Input */
+input {
+    padding: 10px 15px;
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    width: 200px;
+    text-align: center;
+}
+
+/* 🔘 Button */
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(45deg, #ffcc00, #ff9900);
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+/* 🎂 Popup */
+.popup {
+    position: fixed;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%) scale(0.8);
+    background: white;
+    color: black;
+    padding: 30px;
+    border-radius: 20px;
+    font-size: 24px;
+    box-shadow: 0 0 30px rgba(0,0,0,0.4);
+    animation: popUp 0.4s ease forwards;
+}
+
+@keyframes popUp {
+    to {
+        transform: translate(-50%, -50%) scale(1);
+    }
+}
+
+.hidden {
+    display: none;
+}
+
+/* 🎈 Balloon (better look) */
+.balloon {
+    position: absolute;
+    width: 40px;
+    height: 50px;
+    border-radius: 50%;
+    animation: floatUp 4s linear forwards;
+}
+
+/* Balloon string */
+.balloon::after {
+    content: "";
+    position: absolute;
+    width: 2px;
+    height: 20px;
+    background: white;
+    left: 50%;
+    top: 50px;
+}
+
+@keyframes floatUp {
+    from {
+        transform: translateY(0);
+    }
+    to {
+        transform: translateY(-800px);
+        opacity: 0;
+    }
+}
+
+/* 🎆 Firework */
+.firework {
+    position: absolute;
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    animation: explode 1s ease-out forwards;
+}
+
+@keyframes explode {
+    from {
+        transform: scale(1);
+        opacity: 1;
+    }
+    to {
+        transform: scale(20);
+        opacity: 0;
+    }
+}
+
+/* 🌙 Light Mode */
+.light-mode {
+    background: linear-gradient(135deg, #ffffff, #e0e0e0);
+    color: #222;
+}
+
+.light-mode nav {
+    background: rgba(0,0,0,0.1);
+}
+
+.light-mode input {
+    background: #f2f2f2;
+}
+
+.light-mode button {
+    background: linear-gradient(45deg, #333, #555);
+    color: white;
+}

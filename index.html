@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Docker Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🎵 Music -->
+<audio id="bgMusic" loop>
+    <source src="birthday.mp3" type="audio/mpeg">
+</audio>
+
+<!-- 🌙 Theme Toggle -->
+<button id="themeToggle" style="position:absolute; top:10px; right:10px;">
+    🌙 Toggle Mode
+</button>
+
+<header>
+    <nav>
+        <div class="logo">🚀 DevDocker</div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">About</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to My <span>Containerized</span> World</h1>
+    <p>Running inside Docker 🐳</p>
+
+    <!-- 👇 Name Input -->
+    <input type="text" id="nameInput" placeholder="Enter Name">
+
+    <!-- 👇 Button -->
+    <button id="magicButton">🎉 Click for Wish</button>
+</section>
+
+<!-- 🎂 Popup -->
+<div id="birthdayPopup" class="popup hidden">
+    <h2 id="wishText">🎂 Happy Birthday!</h2>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
